@@ -1,0 +1,39 @@
+Objective
+The main objective of this project was to build a reusable React component named ProductCard that can display product details (name, price, and stock status) dynamically using props. 
+The project helps in understanding how to pass data to components and render it in a styled layout without changing the component structure.
+
+
+What I To Do
+Create a React + Vite project as the base.
+Build a ProductCard component that accepts props:
+Product Name
+Price
+Stock Status (In Stock / Out of Stock)
+Use this component multiple times to show different products.
+Style the output using CSS so that each product appears inside a card with borders, spacing, and different colors for stock status.
+Display all the product cards together inside a bordered container with a title “Products List”.
+
+
+How i did 
+First, we created the project using Vite + React.
+Then, we built the ProductCard.tsx component and used props to pass dynamic values (name, price, inStock).
+In the App.tsx file, we rendered multiple ProductCard components for different products (Mouse, Keyboard, Monitor).
+After that, we added CSS styles (index.css) to give:
+A border around the whole container
+Individual borders and spacing for each card
+Green color for “In Stock” and red for “Out of Stock”
+Grid layout for better alignment
+Finally, we ran the app and verified that the output matched the expected design.
+
+
+Learning Outcomes
+How to create and use React components.
+The concept of props and how to pass data dynamically.
+How to apply conditional rendering (changing text color based on stock status).
+How to structure a React project using Vite.
+How to style components using CSS to make them look like real product cards.
+The importance of reusability – we wrote the component once and reused it for multiple products.
+
+
+working project
+ Local:   http://localhost:5174/
